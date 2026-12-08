@@ -143,6 +143,7 @@ export function seoHead(lang: Language): Set<HeadElement> {
     metaTag("name", "description", t.seoDescription),
     { type: "link", props: { rel: "canonical", href: url } },
     metaTag("property", "og:url", url),
+    metaTag("property", "google-site-verification", "-jEVeeb4ylGw1n89Eugjg-SvmykztarjfJjTVaYQM-k"),
     metaTag("property", "og:title", t.seoTitle),
     metaTag("property", "og:description", t.seoDescription),
     metaTag("property", "og:locale", m.locale),
